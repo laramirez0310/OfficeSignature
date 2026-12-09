@@ -137,34 +137,6 @@ function get_cal_offset()
 {
   let str = ""; 
 
-        str += ` <style> @media only screen and (max-width: 480px) {
-
-                      .sig-col {
-                          display: block !important;
-                          width: 100% !important;
-                          box-sizing: border-box !important;
-                      }
-
-                      .sig-address {
-                          border-left: none !important;
-                          padding-left: 0 !important;
-                          padding-top: 10px !important;
-                      }
-
-                      .sig-social {
-                          display: block !important;
-                          width: 100% !important;
-                          padding-top: 10px !important;
-                      }
-
-                      .sig-banner {
-                          display: block !important;
-                          width: 100% !important;
-                      }
-                  }
-                  </style>
-                  `;
-
         str +='<table border="0" cellpadding="1" cellspacing="1"><tbody><tr><td valign="top"><font size="3" color="#17365d" face="Arial">';
         str +='<strong>'+ user_info.name +'</strong></font>';
         //str +='<strong>'+ user_info.name + (is_valid_data(user_info.GrdoAcad) ? ", " + user_info.GrdoAcad : "") +'</strong></font>';
@@ -188,22 +160,20 @@ function get_cal_offset()
             : "";
         }
 
-        str +='</font></td></tr><tr><td><table border="0" cellpadding="0" cellspacing="0" width="100%">';
-        str +='<tbody><tr>';
-        str +='<td class="sig-col" width="240" height="81">';
+        str +='</font></td></tr><tr><td><table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td width="240" height="81">';
         str += firmalogo;
 
-        str+= '</td>';
-        str +='<td class="sig-col sig-address" style="padding:0 0 0 15px;border-left:solid 1pt #7f7f7f;">';
+        str+= '</td><td width="15"></td>';
+        str +='<td style="padding:0 0 0 15px;border-left-style:solid;border-left-width:1pt;border-left-color:#7f7f7f">';
 
         str +='<p><font size="2" face="Arial">';
         str += firmadir;
         str +='</font></p></td></tr></tbody></table></td></tr><tr><td height="70" align="left" valign="middle">';
-        str +='<table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td class="sig-col sig-banner">';
+        str +='<table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td style="width:auto; height:auto;">';
         
         str += firmabanner;
 
-        str +='</td><td width="15"></td><td class="sig-col sig-social" width="150" height="70">';
+        str +='</td><td width="15"></td><td class="social" style="display: flex; align-items: center;justify-content: space-around;" width="150" height="70">';
 
         str += firmasocial;
 
