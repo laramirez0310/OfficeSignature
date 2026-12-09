@@ -136,7 +136,7 @@ function create_user_info()
     user_info.email = email;
     user_info.job =  _job_title.val().trim();
     user_info.phone = _phone_number.val().trim();
-    user_info.cellphone = _cellphone_number.val().trim();
+    //user_info.cellphone = _cellphone_number.val().trim();
     user_info.pronoun = _preferred_pronoun.val().trim();
 
   
