@@ -199,11 +199,11 @@ function get_cal_offset()
         str +='<p><font size="2" face="Arial">';
         str += firmadir;
         str +='</font></p></td></tr></tbody></table></td></tr><tr><td height="70" align="left" valign="middle">';
-        str +='<table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td style="width:auto; height:auto;">';
+        str +='<table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td class="sig-col sig-banner">';
         
         str += firmabanner;
 
-        str +='</td><td width="15"></td><td class="social" style="display: flex; align-items: center;justify-content: space-around;" width="150" height="70">';
+        str +='</td><td width="15"></td><td class="sig-col sig-social" width="150" height="70">';
 
         str += firmasocial;
 
